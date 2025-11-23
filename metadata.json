@@ -1,0 +1,5 @@
+{
+  "name": "MailSmith AI",
+  "description": "An intelligent email generator and enhancer that helps you draft professional, friendly, or persuasive emails in seconds using Google Gemini.",
+  "requestFramePermissions": []
+}
